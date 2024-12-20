@@ -1,3 +1,5 @@
+Copy the code block below in a new .cpp file. Make sure to also edit ```<Action/CommonAction.h>``` to include the new action (see below)
+
 
 ```
 #include "spdlog/spdlog.h"
