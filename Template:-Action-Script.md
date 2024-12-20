@@ -1,3 +1,5 @@
+
+```
 #include "spdlog/spdlog.h"
 #include <Action/Action.h>
 #include <Action/CommonAction.h> // Add entry for scripted skill, for example: HeavyShot = 97,
@@ -51,3 +53,4 @@ public:
 
 // Expose the script to the scripting engine
 EXPOSE_SCRIPT( ActionTemplate ); // Example EXPOSE_SCRIPT( ActionHeavyShot );
+```
