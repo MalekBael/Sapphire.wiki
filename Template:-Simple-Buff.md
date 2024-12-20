@@ -1,5 +1,8 @@
 The code below can be used to script a simple Buff, in this case Bards' Raging Strikes
 
+Disclaimer: In order for this buff script to work, a corresponding action script needs to be created. 
+
+For example: There needs to be a script for the action "Raging Strikes" that triggers the use of the status effect "Raging Strikes"
 
 ```
 #include <Action/CommonAction.h> // Add entry for scripted status effect, for example: Raging_Strikes = 125,
