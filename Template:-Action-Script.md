@@ -18,7 +18,7 @@ using namespace Sapphire::World::Action;
 using namespace Sapphire::Entity;
 
 // Replace `ActionID` with the corresponding action ID
-class ActionTemplate : public Sapphire::ScriptAPI::ActionScript // Example class ActionHeavyShot : public Sapphire::ScriptAPI::ActionScript
+class ActionTemplate : public Sapphire::ScriptAPI::ActionScript // Example class ActionHeavyShot : public Sapphire::etc.etc
 {
 public:
     // Constructor with the action ID
